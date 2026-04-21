@@ -30,4 +30,4 @@ npm run dev
 npm run build
 ```
 
-Le dossier `dist/` contient la version statique produite par Vite.
+Le dossier `dist/` contient la version statique produite par Vite. Le build inline le JavaScript et le CSS dans `dist/index.html`, ce qui permet aussi d'ouvrir directement ce fichier dans un navigateur avec le dossier `dist/images` a cote.
